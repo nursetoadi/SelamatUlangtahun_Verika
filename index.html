@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy Birthday Rika 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="scene" id="scene">
+  <div class="stars" id="stars"></div>
+  <div class="glow"></div>
+  <div class="vignette"></div>
+
+  <!-- 🌟 BUNTING SEGITIGA -->
+  <svg class="bunting bunting-left" viewBox="0 0 600 200" aria-hidden="true">
+    <path class="bunting-string" d="M0 20 Q300 90 600 10"/>
+    <g class="flags">
+      <polygon points="70,60 95,60 82,95" fill="#ff7aa2"/>
+      <polygon points="140,75 165,75 152,110" fill="#ffb6d9"/>
+      <polygon points="210,85 235,85 222,120" fill="#ffd166"/>
+      <polygon points="280,90 305,90 292,125" fill="#ffe4f0"/>
+      <polygon points="350,85 375,85 362,120" fill="#c2306b"/>
+      <polygon points="420,75 445,75 432,110" fill="#ff7aa2"/>
+      <polygon points="490,60 515,60 502,95" fill="#ffd166"/>
+    </g>
+  </svg>
+  <svg class="bunting bunting-right" viewBox="0 0 600 200" aria-hidden="true">
+    <path class="bunting-string" d="M0 10 Q300 90 600 20"/>
+    <g class="flags">
+      <polygon points="90,58 115,58 102,93" fill="#ffb6d9"/>
+      <polygon points="160,73 185,73 172,108" fill="#ffd166"/>
+      <polygon points="230,83 255,83 242,118" fill="#ff7aa2"/>
+      <polygon points="300,88 325,88 312,123" fill="#ffe4f0"/>
+      <polygon points="370,83 395,83 382,118" fill="#c2306b"/>
+      <polygon points="440,73 465,73 452,108" fill="#ffd166"/>
+      <polygon points="510,58 535,58 522,93" fill="#ffb6d9"/>
+    </g>
+  </svg>
+
+  <header>
+    <p class="eyebrow">a little celebration, made with love</p>
+    <h1>Happy Birthday<br><span>Rika</span> 🎂</h1>
+    <p class="subtitle">Semoga harimu selalu penuh warna, tawa, dan hal-hal manis.</p>
+  </header>
+
+  <!-- FOTO -->
+  <figure class="photo-frame" id="photoFrame" tabindex="0" aria-label="Foto Rika">
+    <div class="frame-inner">
+      <img src="assets/rika.jpg" alt="Rika" loading="eager">
+    </div>
+    <figcaption>the birthday girl ✨</figcaption>
+  </figure>
+
+  <!-- 🎈 BALON (3 buah, warna & bentuk beda) -->
+  <div class="balloons" aria-hidden="true">
+    <svg class="balloon balloon-left" id="balloonLeft" viewBox="0 0 220 520">
+      <path class="string" d="M110 260 Q90 380 120 500"/>
+      <ellipse class="balloon-body" cx="110" cy="140" rx="78" ry="100"/>
+      <path class="knot" d="M100 245 L120 245 L110 262 Z"/>
+      <ellipse class="shine" cx="80" cy="100" rx="14" ry="22"/>
+    </svg>
+    <svg class="balloon balloon-left2" id="balloonLeft2" viewBox="0 0 220 520">
+      <path class="string" d="M110 250 Q130 370 95 500"/>
+      <ellipse class="balloon-body" cx="110" cy="132" rx="64" ry="84"/>
+      <path class="knot" d="M100 220 L120 220 L110 238 Z"/>
+      <ellipse class="shine" cx="84" cy="96" rx="11" ry="18"/>
+    </svg>
+    <svg class="balloon balloon-right" id="balloonRight" viewBox="0 0 220 520">
+      <path class="string" d="M110 260 Q130 380 100 500"/>
+      <ellipse class="balloon-body" cx="110" cy="150" rx="68" ry="88"/>
+      <path class="knot" d="M100 243 L120 243 L110 260 Z"/>
+      <ellipse class="shine" cx="82" cy="112" rx="12" ry="19"/>
+    </svg>
+  </div>
+
+  <!-- 🎁 KADO -->
+  <div class="gifts" aria-hidden="true">
+    <svg class="gift gift-left" viewBox="0 0 140 140">
+      <rect x="15" y="60" width="110" height="70" rx="6" fill="#c2306b"/>
+      <rect x="10" y="45" width="120" height="22" rx="5" fill="#ff7aa2"/>
+      <rect x="62" y="45" width="16" height="85" fill="#ffe4f0"/>
+      <path d="M70 45 C50 20 90 20 70 45 C90 20 130 30 70 45" fill="none" stroke="#ffe4f0" stroke-width="6"/>
+    </svg>
+    <svg class="gift gift-right" viewBox="0 0 140 140">
+      <rect x="20" y="65" width="100" height="65" rx="6" fill="#6a0f34"/>
+      <rect x="14" y="50" width="112" height="20" rx="5" fill="#ffd166"/>
+      <rect x="64" y="50" width="14" height="80" fill="#ffb6d9"/>
+      <path d="M70 50 C55 28 85 28 70 50 C85 28 120 35 70 50" fill="none" stroke="#ffb6d9" stroke-width="5"/>
+    </svg>
+  </div>
+
+  <!-- 🎂 KUE -->
+  <div class="cake" id="cake" aria-label="Kue ulang tahun" tabindex="0" role="button">
+    <div class="candle">
+      <span class="flame" id="flame"></span>
+      <span class="smoke" id="smoke"></span>
+    </div>
+    <div class="cake-top"></div>
+    <div class="cake-body"></div>
+  </div>
+
+  <!-- 💨 KONTROL TIUP / GOYANG -->
+  <div class="blow-controls" id="blowControls">
+    <p class="blow-hint" id="blowHint">Klik kue untuk menyalakan/menjadikan sensor tiup & goyang</p>
+    <button id="activateSensorBtn" class="sensor-btn" type="button">💨 Aktifkan Tiup & Goyang</button>
+    <div class="mic-meter" id="micMeter"><span id="micLevel"></span></div>
+  </div>
+
+  <div class="petals-falling" id="petals"></div>
+  <div class="heart" id="heart">💗</div>
+
+  <!-- 🎈 LAMPION TERBANG -->
+  <div class="lanterns" aria-hidden="true">
+    <div class="lantern lantern-1"></div>
+    <div class="lantern lantern-2"></div>
+    <div class="lantern lantern-3"></div>
+  </div>
+
+  <!-- 🌼 BUNGA KECIL -->
+  <div class="mini-flowers" aria-hidden="true">
+    <span>🌼</span><span>🌸</span><span>🌷</span><span>🌺</span><span>🌸</span><span>🌼</span>
+  </div>
+
+  <!-- MUSIK DRAGGABLE -->
+  <div id="musicWidget" class="music-widget" role="group" aria-label="Pemutar musik">
+    <button id="musicButton" class="music-button" type="button" aria-label="Putar musik">♫ Play music</button>
+    <button id="muteButton" class="mute-button" type="button" aria-label="Bisukan musik">🔊</button>
+  </div>
+  <audio id="backgroundMusic" src="assets/teman-hidup.mp3" preload="none" loop></audio>
+
+  <footer>
+    <span>made with a little bit of magic</span>
+    <button id="wishButton">Make a wish ✨</button>
+  </footer>
+  <p class="wish" id="wish">Semoga panjang umur, sehat selalu, dan bahagia. 🌷</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
